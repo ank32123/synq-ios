@@ -1,0 +1,39 @@
+{
+  "name": "SYNQ",
+  "identifier": "REPLACE_WITH_APPROVED_SOURCE_IDENTIFIER",
+  "subtitle": "Independent wellness companion",
+  "apps": [
+    {
+      "name": "SYNQ",
+      "bundleIdentifier": "com.ankitkortikar.forma",
+      "developerName": "REPLACE_WITH_APPROVED_DISPLAY_NAME",
+      "subtitle": "Sleep, training and recovery in one place",
+      "localizedDescription": "An independent local-first wellness companion for compatible wearable hardware. Metrics are experimental and not medical measurements.",
+      "iconURL": "REPLACE_WITH_APPROVED_HTTPS_ICON_URL",
+      "tintColor": "#B6A6F4",
+      "versions": [
+        {
+          "version": "REPLACE_WITH_VERIFIED_RELEASE_VERSION",
+          "buildVersion": "REPLACE_WITH_VERIFIED_RELEASE_BUILD",
+          "date": "REPLACE_WITH_ISO_RELEASE_DATE",
+          "localizedDescription": "REPLACE_WITH_APPROVED_RELEASE_NOTES",
+          "downloadURL": "REPLACE_WITH_VERIFIED_HTTPS_RELEASE_ASSET_URL",
+          "size": 0,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.background-delivery"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "SYNQ reads live heart rate from your chosen Bluetooth sensor.",
+          "NSHealthShareUsageDescription": "SYNQ reads heart rate, sleep and selected vitals to show your health history. With permission, it derives your age to estimate training zones; your birth date is not stored.",
+          "NSMotionUsageDescription": "SYNQ uses handset motion locally to animate the water surface. Motion readings are not saved or shared."
+        }
+      }
+    }
+  ],
+  "news": []
+}
